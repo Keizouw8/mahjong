@@ -14,7 +14,8 @@
 	import TileElement from "./tile.svelte";
 
 	const tileBack = "\u{1F02B}";
-	
+
+	// svelte-ignore non_reactive_update
 	let socket: PartySocket;
 	let roomid = $derived(page.params.id);
 	let uuid = $state("");

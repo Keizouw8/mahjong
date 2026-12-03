@@ -8,5 +8,7 @@
 </script>
 <h1>mahjong</h1>
 <button {onclick}>join room</button>
-<h2>see also</h2>
-<a href="https://empire.madum.cc">empire: real time risk</a>
+<footer>
+	<h2>see also</h2>
+	<a href="https://empire.madum.cc">empire: real-time conquest game</a>
+</footer>
